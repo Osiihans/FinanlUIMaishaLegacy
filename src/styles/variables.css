@@ -1,0 +1,130 @@
+:root {
+  /* ── Sidebar — always dark ── */
+  --sidebar-bg: #111827;
+  --sidebar-width: 280px;
+  --sidebar-collapsed: 72px;
+  --sidebar-text: rgba(255,255,255,0.6);
+  --sidebar-text-strong: #ffffff;
+  --sidebar-section-label: rgba(255,255,255,0.3);
+  --sidebar-hover: rgba(255,255,255,0.07);
+  --sidebar-active: rgba(15, 201, 184, 0.15);
+  --sidebar-border: rgba(255,255,255,0.08);
+  --sidebar-logo-text: #ffffff;
+
+  /* ── Brand Colors ── */
+  --accent: #0fc9b8;
+  --accent-dim: rgba(15, 201, 184, 0.12);
+  --accent-dark: #0aa899;
+
+  /* ── Semantic Colors ── */
+  --blue: #3b82f6;
+  --green: #10b981;
+  --amber: #f59e0b;
+  --red: #ef4444;
+  --purple: #8b5cf6;
+
+  /* ── Surface Colors — Light Mode ── */
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --card-alt: #f9fafb;
+  --border: #e5e9ef;
+  --light: #f3f4f6;
+  --input-bg: #ffffff;
+  --text: #111827;
+  --text-secondary: #374151;
+  --muted: #6b7280;
+
+  /* ── Badge colors — light mode ── */
+  --badge-blue-bg: #dbeafe;   --badge-blue-text: #1d4ed8;
+  --badge-green-bg: #dcfce7;  --badge-green-text: #15803d;
+  --badge-amber-bg: #fef3c7;  --badge-amber-text: #b45309;
+  --badge-red-bg: #fee2e2;    --badge-red-text: #b91c1c;
+  --badge-purple-bg: #ede9fe; --badge-purple-text: #7c3aed;
+  --badge-teal-bg: #ccfbf1;   --badge-teal-text: #0f766e;
+  --badge-orange-bg: #ffedd5; --badge-orange-text: #c2410c;
+  --badge-gray-bg: #f3f4f6;   --badge-gray-text: #6b7280;
+
+  /* ── Stat icon backgrounds — light mode ── */
+  --stat-blue-bg: #eff6ff;
+  --stat-green-bg: #f0fdf4;
+  --stat-amber-bg: #fffbeb;
+  --stat-red-bg: #fef2f2;
+  --stat-purple-bg: #faf5ff;
+  --stat-teal-bg: #f0fdfa;
+
+  /* ── Danger zone ── */
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+
+  /* ── Shadows ── */
+  --shadow: 0 1px 4px rgba(0,0,0,0.06), 0 2px 12px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.12);
+
+  /* ── Radius ── */
+  --radius: 10px;
+  --radius-sm: 6px;
+  --radius-lg: 14px;
+
+  /* ── Layout ── */
+  --header-height: 64px;
+  --header-bg: rgba(255,255,255,0.97);
+
+  /* ── Transitions ── */
+  --transition: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-md: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-sidebar: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ── Glow ── */
+  --glow-accent: 0 0 0 3px rgba(15, 201, 184, 0.18), 0 4px 20px rgba(15, 201, 184, 0.12);
+  --glow-blue: 0 0 0 3px rgba(59, 130, 246, 0.18);
+  --glow-red: 0 0 0 3px rgba(239, 68, 68, 0.18);
+
+  /* ── Typography ── */
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Syne', var(--font-sans);
+}
+
+/* ════════════════════════════════════════════════
+   DARK MODE
+════════════════════════════════════════════════ */
+[data-theme="dark"] {
+  --bg: #0d1117;
+  --card: #161b22;
+  --card-alt: #1c2128;
+  --border: #30363d;
+  --light: #1c2128;
+  --input-bg: #21262d;
+  --text: #e6edf3;
+  --text-secondary: #c9d1d9;
+  --muted: #8b949e;
+  --header-bg: rgba(22, 27, 34, 0.97);
+
+  --shadow: 0 1px 4px rgba(0,0,0,0.3), 0 2px 12px rgba(0,0,0,0.2);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.4), 0 2px 6px rgba(0,0,0,0.2);
+  --shadow-lg: 0 10px 40px rgba(0,0,0,0.5);
+
+  --accent-dim: rgba(15, 201, 184, 0.1);
+
+  /* ── Badge colors — dark mode ── */
+  --badge-blue-bg: rgba(59,130,246,0.15);   --badge-blue-text: #93c5fd;
+  --badge-green-bg: rgba(16,185,129,0.15);  --badge-green-text: #6ee7b7;
+  --badge-amber-bg: rgba(245,158,11,0.15);  --badge-amber-text: #fcd34d;
+  --badge-red-bg: rgba(239,68,68,0.15);     --badge-red-text: #fca5a5;
+  --badge-purple-bg: rgba(139,92,246,0.15); --badge-purple-text: #c4b5fd;
+  --badge-teal-bg: rgba(15,201,184,0.15);   --badge-teal-text: #5eead4;
+  --badge-orange-bg: rgba(249,115,22,0.15); --badge-orange-text: #fdba74;
+  --badge-gray-bg: rgba(255,255,255,0.06);  --badge-gray-text: #8b949e;
+
+  /* ── Stat icon backgrounds — dark mode ── */
+  --stat-blue-bg: rgba(59,130,246,0.12);
+  --stat-green-bg: rgba(16,185,129,0.12);
+  --stat-amber-bg: rgba(245,158,11,0.12);
+  --stat-red-bg: rgba(239,68,68,0.12);
+  --stat-purple-bg: rgba(139,92,246,0.12);
+  --stat-teal-bg: rgba(15,201,184,0.12);
+
+  /* ── Danger zone — dark mode ── */
+  --danger-bg: rgba(239,68,68,0.08);
+  --danger-border: rgba(239,68,68,0.25);
+}
